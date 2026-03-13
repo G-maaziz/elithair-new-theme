@@ -1,0 +1,43 @@
+{
+  "name": "hero",
+  "title": "Hero Block",
+  "fields": [
+    {
+      "type": "select",
+      "name": "layout",
+      "label": "Layout",
+      "choices": [
+        { "label": "Image Left", "value": "image-left", "class": "imageLeft" },
+        { "label": "Image Right", "value": "image-right", "class": "imageRight" },
+        { "label": "Text Only", "value": "text-only", "class": "" }
+      ]
+    },
+    {
+      "type": "text",
+      "name": "title",
+      "label": "Title"
+    },
+    {
+      "type": "textarea",
+      "name": "description",
+      "label": "Description"
+    },
+    {
+      "type": "true_false",
+      "name": "show_button",
+      "label": "Show Button"
+    },
+    {
+      "type": "text",
+      "name": "button_text",
+      "label": "Button Text",
+      "conditions": [
+        {
+          "field": "show_button",
+          "operator": "==",
+          "value": "1"
+        }
+      ]
+    }
+  ]
+}

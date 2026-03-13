@@ -1,0 +1,31 @@
+{
+  "name": "elithair-master",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "start": "wp-scripts start",
+    "build": "wp-scripts build",
+    "generate:block": "node scripts/generate-block.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "sass": "^1.98.0",
+    "vite": "^8.0.0"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^19.2.4",
+    "chokidar": "^5.0.0",
+    "eslint": "^10.0.3",
+    "fs-extra": "^11.3.4",
+    "glob": "^13.0.6",
+    "prettier": "^3.8.1",
+    "stylelint": "^17.4.0"
+  }
+}

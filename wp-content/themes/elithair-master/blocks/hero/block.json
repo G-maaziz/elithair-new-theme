@@ -1,0 +1,10 @@
+{
+  "name": "acf/hero",
+  "title": "Hero Block",
+  "category": "custom",
+  "icon": "layout",
+  "acf": {
+    "mode": "preview",
+    "renderTemplate": "template.php"
+  }
+}
